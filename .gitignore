@@ -1,0 +1,45 @@
+# Binaries
+/auth-server
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go build artifacts
+*.log
+*.cache/
+*.tmp/
+*.prof
+
+# Dependency directories
+vendor/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+
+# Environment & local configs
+.env
+.env.*
+!env.example
+
+# Docker
+*.pid
+*.seed
+*.bak
+docker-compose.override.yml
+docker-data/
+db_data/
+
+# Coverage / reports
+coverage.out
+*.coverprofile
+
+# Misc
+Thumbs.db
